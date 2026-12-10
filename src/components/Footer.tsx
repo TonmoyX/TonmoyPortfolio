@@ -22,7 +22,7 @@ export default function Footer() {
         </div>
         <SocialLinks className="mb-2.5" />
         <div className="mt-2.5 text-sm text-white">
-          &copy; Morshed Alam Tonmoy | All rights reserved 2026
+          &copy; Morshed Alam Tonmoy | All rights reserved 2027
         </div>
       </Reveal>
     </footer>

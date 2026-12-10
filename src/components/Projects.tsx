@@ -15,20 +15,29 @@ import {
 } from "react-icons/fa6";
 import { DiCss3Full, DiHtml5 } from "react-icons/di";
 import {
+  SiCloudflare,
   SiDaisyui,
+  SiExpo,
   SiExpress,
   SiFramer,
   SiHeroui,
   SiJavascript,
   SiJsonwebtokens,
   SiMongodb,
+  SiNestjs,
   SiNextdotjs,
   SiNodedotjs,
+  SiPostgresql,
+  SiPrisma,
   SiRadixui,
   SiReact,
+  SiReactquery,
   SiShadcnui,
+  SiSocketdotio,
   SiStripe,
   SiTailwindcss,
+  SiTypescript,
+  SiWebrtc,
 } from "react-icons/si";
 import SectionTitle from "./SectionTitle";
 import { StaggerContainer, StaggerItem } from "./motion/Stagger";
@@ -53,9 +62,39 @@ const TECH_ICON_MAP: Record<string, { Icon: IconType; color: string }> = {
   "Radix UI": { Icon: SiRadixui, color: "#E2E8F0" },
   "Better Auth": { Icon: FaLock, color: "#4299E1" },
   Stripe: { Icon: SiStripe, color: "#635BFF" },
+  TypeScript: { Icon: SiTypescript, color: "#3178C6" },
+  PostgreSQL: { Icon: SiPostgresql, color: "#4169E1" },
+  NestJS: { Icon: SiNestjs, color: "#E0234E" },
+  Prisma: { Icon: SiPrisma, color: "#E2E8F0" },
+  "TanStack Query": { Icon: SiReactquery, color: "#FF4154" },
+  "Socket.io": { Icon: SiSocketdotio, color: "#E2E8F0" },
+  WebRTC: { Icon: SiWebrtc, color: "#E2E8F0" },
+  "React Native": { Icon: SiReact, color: "#61DAFB" },
+  Expo: { Icon: SiExpo, color: "#E2E8F0" },
+  "Cloudflare R2": { Icon: SiCloudflare, color: "#F38020" },
 };
 
 const PROJECTS = [
+  {
+    title: "DualSphere",
+    image: "/images/DualSphere.png",
+    stack:
+      "Next.js • React • TypeScript • Tailwind CSS • TanStack Query • Node.js • Express.js • PostgreSQL • Socket.io • WebRTC • React Native • Expo • Stripe",
+    description:
+      "DualSphere is a dual-mode social network where people post, comment and chat either under their own name or anonymously, with the author link AES-encrypted and unsealable only through an audited, MFA-protected admin process. It ships as a web app, a React Native Android app and an admin panel on one Node.js and PostgreSQL API, with a ranked feed, reels, stories, communities, real-time chat and WebRTC voice/video calls. It also includes a creator economy with memberships, paid posts and a double-entry wallet ledger, plus business pages, an Ads Manager and an AI Ad Studio.",
+    live: "https://dualsphere.onrender.com",
+    github: "https://github.com/TonmoyX/Frontend-DualSphere",
+  },
+  {
+    title: "HyperXion",
+    image: "/images/HyperXion.png",
+    stack:
+      "Next.js • React • TypeScript • Tailwind CSS • TanStack Query • NestJS • Prisma • PostgreSQL • Cloudflare R2",
+    description:
+      "HyperXion is a space exploration and astronomy platform that explains planets, moons, stars and missions in plain English, with mission updates, roadmaps, discoveries, articles and interactive quizzes. Every page is driven by a NestJS and Prisma API on PostgreSQL, and changes published from the admin Control Center refresh the live site within seconds through on-demand revalidation. The Control Center manages all content, media, users and settings with role-based permissions, MFA sign-in, CSRF protection and an append-only audit log.",
+    live: "https://hyperxion.onrender.com",
+    github: "https://github.com/TonmoyX/HyperXionFront",
+  },
   {
     title: "Property Rental",
     image: "/images/PropRent.png",
@@ -65,25 +104,6 @@ const PROJECTS = [
       "Property Rental is a full-stack, multi-role property rental platform where Admins, Owners, and Tenants can manage listings, browse properties, and complete bookings. Built with Next.js, React, and MongoDB, it features secure authentication via Better Auth, Stripe-powered payments, and a responsive, animated UI.",
     live: "https://property-rent-client.vercel.app",
     github: "https://github.com/TonmoyX/Property-Rent-Client",
-  },
-  {
-    title: "HyperXion",
-    image: "/images/HyperXion_Work.png",
-    stack: "Next.js • React • Tailwind CSS • Framer Motion • HeroUI",
-    description:
-      "HyperXion is a comprehensive educational web platform exploring the cosmos, celestial bodies, and space exploration. Our mission is to democratize access to space science education, making complex astronomical concepts accessible to students of all levels. We aspire to inspire the next generation of astronomers and engineers while fostering scientific literacy and a deeper understanding of our place in the universe.",
-    live: "https://hyper-xion.vercel.app",
-    github: "https://github.com/TonmoyX/HyperXion-NewEdition",
-  },
-  {
-    title: "Doctor Appointment",
-    image: "/images/DocAppoint.png",
-    stack:
-      "Html • Next.js • React • Node.js • Express.js • MongoDB • JWT • JavaScript (ES6+) • REST API",
-    description:
-      "DocAppoint is a full-stack doctor appointment booking system where users can search doctors, view profiles, and book/manage appointments online. It is built using Next.js, React, Node.js, Express.js, and MongoDB with secure JWT authentication and a responsive modern UI.",
-    live: "https://docappoint-snowy.vercel.app",
-    github: "https://github.com/TonmoyX/DocAppoint-client",
   },
   // {
   //   title: "Dragon News",
@@ -98,6 +118,16 @@ const PROJECTS = [
 ];
 
 const MORE_PROJECTS = [
+  {
+    title: "Doctor Appointment",
+    image: "/images/DocAppoint.png",
+    stack:
+      "Html • Next.js • React • Node.js • Express.js • MongoDB • JWT • JavaScript (ES6+) • REST API",
+    description:
+      "DocAppoint is a full-stack doctor appointment booking system where users can search doctors, view profiles, and book/manage appointments online. It is built using Next.js, React, Node.js, Express.js, and MongoDB with secure JWT authentication and a responsive modern UI.",
+    live: "https://docappoint-snowy.vercel.app",
+    github: "https://github.com/TonmoyX/DocAppoint-client",
+  },
   {
     title: "SunCart",
     image: "/images/SunCartWork.png",

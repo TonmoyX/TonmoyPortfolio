@@ -68,9 +68,10 @@ export default function Header() {
             transition={{ duration: 0.6, delay: 0.3, ease }}
             className="mx-auto mb-7 max-w-[540px] text-sm leading-relaxed text-ink sm:text-base md:mx-0 md:text-lg"
           >
-            I&apos;m a web design and developer specializing in building
-            exceptional digital experiences. Currently, I&apos;m focused on
-            building accessible, human-centered products.
+            I&apos;m a web designer and developer building innovative digital
+            products that help people work smarter. Currently, I&apos;m focused
+            on turning complex workflows into simple, accessible tools that
+            boost productivity.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}

@@ -10,7 +10,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Morshed Alam Tonmoy",
   description:
-    "Portfolio of Morshed Alam Tonmoy — web design and developer specializing in building exceptional digital experiences.",
+    "Portfolio of Morshed Alam Tonmoy — web designer and developer building innovative digital products that help people work smarter.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

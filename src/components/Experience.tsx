@@ -1,25 +1,33 @@
 "use client";
 
 import { useState } from "react";
-import { FaBriefcase, FaBuilding, FaRegCalendar } from "react-icons/fa6";
+import {
+  FaBriefcase,
+  FaBuilding,
+  FaLocationDot,
+  FaRegCalendar,
+} from "react-icons/fa6";
 import SectionTitle from "./SectionTitle";
 import { StaggerContainer, StaggerItem } from "./motion/Stagger";
 
 const EXPERIENCE = [
   {
-    title: "Junior Software Engineer",
-    company: "Dream Prospects",
+    title: "Software Engineer",
+    company: "Degion",
     date: "July 2026 - Present",
+    location: "London, UK",
     bullets: [
-      "Developed and maintained web applications using Django, Next.js, DotNet, and PostgreSQL, resulting in a 60% increase in user engagement.",
-      "Implemented RESTful APIs and integrated third-party services, enhancing application functionality and user experience.",
-      "Collaborated with cross-functional teams to design and implement new features, improving overall product quality and performance.",
+      "Built and maintain Dream Tourism, a live multi-brand travel booking platform (UK, Italy and Ziarah sites) with a Django REST Framework and PostgreSQL backend, Next.js storefronts and one React admin panel that runs all three brands.",
+      "Integrated Stripe payments and webhooks alongside cash and bank-transfer bookings, plus PDF invoices, booking emails and Celery and Redis for background jobs.",
+      "Developing Aplinto, a multi-tenant SaaS platform for education consultancies, with ASP.NET Core (.NET 10, ABP) and PostgreSQL backends and Angular frontends for the public site and the CRM portal.",
+      "Built Aplinto ID, a single sign-on service on OpenID Connect (OpenIddict) shared by every Aplinto app, using a BFF pattern that keeps tokens on the server in Redis and gives the browser only an HttpOnly cookie.",
     ],
   },
   {
     title: "Web Developer As An Intern",
     company: "Digi5 LTD.",
     date: "September 2025 - January 2026",
+    location: "Dhaka, Bangladesh",
     bullets: [
       "Architected and implemented scalable frontend services using React, Tailwind CSS.",
       "Optimized backend services with Node.js and Express, improving response times by 40%.",
@@ -64,6 +72,10 @@ function ExperienceCard({ item }: { item: ExperienceItem }) {
             <span className="inline-flex items-center gap-1.5 text-sm text-ink-faint">
               <FaRegCalendar size={13} />
               {item.date}
+            </span>
+            <span className="inline-flex items-center gap-1.5 text-sm text-ink-faint">
+              <FaLocationDot size={13} />
+              {item.location}
             </span>
           </div>
           <ul className="space-y-1.5 text-base text-ink-muted">

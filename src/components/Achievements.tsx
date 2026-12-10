@@ -7,6 +7,11 @@ import { StaggerContainer, StaggerItem } from "./motion/Stagger";
 
 const ACHIEVEMENTS = [
   {
+    image: "/images/NASA_OpenScience101.png",
+    title: "NASA",
+    description: "[Open Science 101 Certificate of Achievement]",
+  },
+  {
     image: "/images/PH_Certificate.png",
     title: "Programming Hero",
     description: "[Complete Web Development Course Certificate]",
