@@ -76,14 +76,14 @@ const TECH_ICON_MAP: Record<string, { Icon: IconType; color: string }> = {
 
 const PROJECTS = [
   {
-    title: "DualSphere",
-    image: "/images/DualSphere.png",
+    title: "MinyMask",
+    image: "/images/MinyMask.png",
     stack:
       "Next.js • React • TypeScript • Tailwind CSS • TanStack Query • Node.js • Express.js • PostgreSQL • Socket.io • WebRTC • React Native • Expo • Stripe",
     description:
-      "DualSphere is a dual-mode social network where people post, comment and chat either under their own name or anonymously, with the author link AES-encrypted and unsealable only through an audited, MFA-protected admin process. It ships as a web app, a React Native Android app and an admin panel on one Node.js and PostgreSQL API, with a ranked feed, reels, stories, communities, real-time chat and WebRTC voice/video calls. It also includes a creator economy with memberships, paid posts and a double-entry wallet ledger, plus business pages, an Ads Manager and an AI Ad Studio.",
-    live: "https://dualsphere.onrender.com",
-    github: "https://github.com/TonmoyX/Frontend-DualSphere",
+      "MinyMask is a dual-mode social network where people post, comment and chat either under their own name or anonymously, with the author link AES-encrypted and unsealable only through an audited, MFA-protected admin process. It ships as a web app, a React Native Android app and an admin panel on one Node.js and PostgreSQL API, with a ranked feed, reels, stories, communities, real-time chat and WebRTC voice/video calls. It also includes a creator economy with memberships, paid posts and a double-entry wallet ledger, plus business pages, an Ads Manager and an AI Ad Studio.",
+    live: "https://minymask.onrender.com",
+    github: "https://github.com/TonmoyX/Frontend-MinyMask",
   },
   {
     title: "HyperXion",
